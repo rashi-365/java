@@ -1,5 +1,35 @@
+
+# Java
 *.class
-.vscode/
+out/
+bin/
+
+# IntelliJ IDEA
 .idea/
+*.iml
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Operating System
 .DS_Store
 Thumbs.db
